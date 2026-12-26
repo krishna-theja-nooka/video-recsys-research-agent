@@ -13,6 +13,31 @@ short-video watch time, online CTR, or Meta-scale serving.
 
 ![Measured benchmark results](reports/benchmark.png)
 
+## Demo
+
+![FrameLab · Video RecSys demo](assets/demo/demo.gif)
+
+The research report from the three-seed benchmark on MovieLens data.
+
+[Watch the full-quality video](assets/demo/demo.mp4)
+
+<details>
+<summary>Output screenshots</summary>
+
+![Recall, entropy and training time for each model.](assets/demo/output-1.png)
+
+*Recall, entropy and training time for each model.*
+
+![The report header and test results.](assets/demo/output-2.png)
+
+*The report header and test results.*
+
+![Recall at 10, and what the experiment shows.](assets/demo/output-3.png)
+
+*Recall at 10, and what the experiment shows.*
+
+</details>
+
 ## What this project demonstrates
 
 - A two-tower recommender with user/item embeddings, biases and a trainable genre Transformer.
